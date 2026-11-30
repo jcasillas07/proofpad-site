@@ -33,6 +33,11 @@ viewport — the only height that can be guaranteed. `100vh` is declared first a
   stood, linking to `https://apps.apple.com/app/id6815075070` — the country-neutral form,
   Apple sends each visitor to their own store. The artwork is Apple's: sized, never recolored
   or redrawn. The same link is on `/support` and behind `/join`'s [Get Proofpad].
+- **The accounts** (2026-11-30): under the badge, Instagram and TikTok side by side — each
+  platform's glyph (inline SVG, `currentColor`) and the handle, `@proofpad`. The sub-line was
+  made accurate the same day: one national board by the month, and Bouts named — "Log
+  bodyweight workouts. Challenge your friends. Rank on the monthly pull-up and muscle-up
+  leaderboards."
 - **No shadows, no gradients, no glow** — the app's Hard Rule 4. Depth is the Steel→Plate
   surface step and Seam hairlines.
 - The drifting board behind the copy is the app's own sign-in gate, on the web. The rows are
