@@ -53,7 +53,7 @@
     </div>
     <p class="quiet fallback" hidden>Proofpad didn't open — get it below.</p>
     <p class="quiet copied" hidden>Link copied. Install Proofpad, sign in, and you'll land right here.</p>
-    <p class="quiet store" hidden>Coming soon to the App Store.</p>
+    <p class="quiet store" hidden><a href="https://apps.apple.com/app/id6815075070">Open the App Store</a></p>
   </template>
 </main>
 
@@ -221,9 +221,12 @@
       get.addEventListener("click", function () {
         // Copy on the tap (a user gesture): after install and sign-in the
         // app finds the link on the clipboard and opens the join screen —
-        // docs/bouts-spec.md decision 8. The store line replaces the badge
-        // until the app is live (README).
-        var done = function () { copied.hidden = false; store.hidden = false; get.disabled = true; };
+        // docs/bouts-spec.md decision 8. Then the App Store opens (on sale
+        // since 2026-11-27); the store line stays as the way back to it.
+        var done = function () {
+          copied.hidden = false; store.hidden = false; get.disabled = true;
+          location.href = "https://apps.apple.com/app/id6815075070";
+        };
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(link).then(done, function () { legacyCopy(link); done(); });
         } else {

@@ -65,14 +65,12 @@ body.home .wordmark{font-size:clamp(26px,4.4svh,40px);letter-spacing:0}
 body.home .lede{font-size:clamp(21px,3.4svh,31px);font-weight:600;letter-spacing:-.015em;line-height:1.14;margin:0;text-wrap:balance}
 body.home .sub{font-size:clamp(14px,1.85svh,17px);color:var(--ash);line-height:1.5;margin:0;max-width:34ch}
 body.home .cta{display:flex;flex-direction:column;align-items:center;gap:clamp(9px,1.5svh,14px)}
-/* The CTA slot. Apple's official white App Store badge replaces this line on
-   launch day and nothing else moves. Birch never appears on the site: the
-   badge is Apple's artwork, so the page's one action wears Apple's color. */
-body.home .slot{
-  border:1px solid var(--seam);border-radius:6px;color:var(--ash);margin:0;
-  padding:0 22px;height:clamp(42px,5.6svh,50px);display:flex;align-items:center;
-  font-size:clamp(14px,1.8svh,16px);
-}
+/* The CTA: Apple's official white App Store badge, in the seat the
+   "Coming soon" line held until launch (2026-11-27). Birch never appears on
+   the site: the badge is Apple's artwork, so the page's one action wears
+   Apple's color. The badge is never recolored or redrawn, only sized. */
+body.home .badge{display:block;line-height:0}
+body.home .badge img{display:block;height:clamp(42px,5.6svh,50px);width:auto}
 body.home .ig{color:var(--smoke);text-decoration:none;font-size:clamp(13px,1.7svh,15px)}
 body.home .ig:hover{color:var(--ash)}
 /* Mobile Safari's toolbar floats over the small viewport, so svh alone does

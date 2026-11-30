@@ -28,10 +28,11 @@ viewport — the only height that can be guaranteed. `100vh` is declared first a
 
 - **No Birch.** The page's one action is the App Store, and Apple requires their own badge
   artwork for it, so that action wears Apple's color. The app's accent never appears here.
-- **No Apple logo, no download badge** until the app is actually live. "for iPhone" and
-  "Coming soon to the App Store" are Apple's sanctioned pre-release wording. On launch day
-  Apple's official **white** App Store badge SVG replaces the `.slot` line and nothing else
-  on the page moves.
+- **The App Store badge** (since 2026-11-30; the app went on sale 2026-11-27): Apple's
+  official **white** badge, `app-store-badge.svg`, sits where "Coming soon to the App Store"
+  stood, linking to `https://apps.apple.com/app/id6815075070` — the country-neutral form,
+  Apple sends each visitor to their own store. The artwork is Apple's: sized, never recolored
+  or redrawn. The same link is on `/support` and behind `/join`'s [Get Proofpad].
 - **No shadows, no gradients, no glow** — the app's Hard Rule 4. Depth is the Steel→Plate
   surface step and Seam hairlines.
 - The drifting board behind the copy is the app's own sign-in gate, on the web. The rows are
@@ -59,8 +60,8 @@ visual check in real Safari (the iOS Simulator works: `xcrun simctl openurl <id>
   the link sees it. The site's first JavaScript: it calls the app's one anonymous RPC
   (`bout_invite_preview`) with the publishable key and renders the terms and the members'
   usernames (display names until 2026-10-18). [Open in Proofpad] is the `proofpad://join?b=` scheme link; [Get Proofpad]
-  copies the invite URL to the clipboard (the app reads it once on a fresh install) and shows
-  the coming-soon line — on launch day that button opens the App Store after copying.
+  copies the invite URL to the clipboard (the app reads it once on a fresh install) and then
+  opens the App Store (since 2026-11-30), leaving an "Open the App Store" link under it.
 - **`.well-known/apple-app-site-association`** makes the same URL a universal link (the app
   opens straight from Messages). Team-scoped, and it lists BOTH apps since 2026-09-23 — the
   store app and Proofpad Dev (`com.proofpad.app.dev`); with both installed, iOS picks one. GitHub Pages serves
