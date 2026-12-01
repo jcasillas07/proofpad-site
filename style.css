@@ -76,6 +76,10 @@ body.home .social{display:flex;gap:clamp(20px,6vw,32px);margin:0}
 body.home .social a{display:flex;align-items:center;gap:8px;color:var(--ash);text-decoration:none;font-size:clamp(14px,1.85svh,16px)}
 body.home .social a:hover{color:var(--chalk)}
 body.home .social svg{width:1.2em;height:1.2em;fill:currentColor;flex:none}
+/* /download's fallback (the page redirects to the App Store; this shows only
+   where an in-app browser blocks that): the app icon, on a Seam hairline
+   because its ground is Steel's own. */
+body.home .appicon{display:block;width:clamp(72px,11svh,96px);height:auto;border:1px solid var(--seam)}
 /* Mobile Safari's toolbar floats over the small viewport, so svh alone does
    not keep the footer clear of it — and Privacy / Delete your data are
    load-bearing (Meta requires both reachable). The extra bottom padding buys

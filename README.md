@@ -19,6 +19,11 @@ the app's design tokens, no build step. Push to `main` and it is live in ~30 sec
   remain Live. `/support` is the App Store listing's support URL (2026-08-29) — keep it
   live too. **`terms.html`** is `/terms` (2026-10-17): the Meta app's Terms of Service URL,
   the paywall's Terms link and Settings' Terms of service row all point at it — keep it live.
+- **`download.html`** is `/download` (2026-12-01): the short link for a bio or a QR code. It
+  sends the visitor straight to `https://apps.apple.com/app/id6815075070` — a meta refresh
+  and a `location.replace`, because GitHub Pages cannot send a server redirect (the response
+  is a 200, never a 302). Where an in-app browser blocks both (Instagram's), the page shows
+  the app icon, the wordmark and one [Open in App Store] button, in the `.home` shape.
 
 `svh`, not `vh`: `100vh` resolves against the toolbar-retracted viewport, so on a phone the
 page loads taller than the screen and clips. `100svh` is the smallest (toolbar-showing)
