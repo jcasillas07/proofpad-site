@@ -1,6 +1,6 @@
 # proofpad.co
 
-The Proofpad website: a landing page, the privacy policy, the terms of service and the support page. Static HTML on GitHub Pages;
+The Proofpad website: a landing page, the privacy policy, the terms of service, the support page, the Bout invite page and `/download`, the short link to the App Store. Static HTML on GitHub Pages;
 the app's design tokens, no build step. Push to `main` and it is live in ~30 seconds.
 
 ## Two page shapes, one stylesheet

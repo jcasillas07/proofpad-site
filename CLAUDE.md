@@ -1,6 +1,6 @@
 # CLAUDE.md — proofpad.co
 
-The Proofpad website: static HTML on GitHub Pages, no build step, wearing the app's design tokens. `README.md` is the technical source of truth for this repo — the two page shapes, the must-stay-live URLs (`/privacy`, `/privacy#delete`, `/terms`, `/support`, `/join`, `/.well-known/apple-app-site-association`), and the deploy (push to `main`, live in about thirty seconds). Read it before touching anything. The app repo is `~/Projects/proofpad`; its `docs/app-privacy.md` is the policy's rationale and the App Store privacy answer sheet, and its `CLAUDE.md` describes the site's place in the product.
+The Proofpad website: static HTML on GitHub Pages, no build step, wearing the app's design tokens. `README.md` is the technical source of truth for this repo — the two page shapes, the must-stay-live URLs (`/privacy`, `/privacy#delete`, `/terms`, `/support`, `/join`, `/download`, `/.well-known/apple-app-site-association`), and the deploy (push to `main`, live in about thirty seconds). Read it before touching anything. The app repo is `~/Projects/proofpad`; its `docs/app-privacy.md` is the policy's rationale and the App Store privacy answer sheet, and its `CLAUDE.md` describes the site's place in the product.
 
 ## Built to sell — read first
 
