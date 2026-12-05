@@ -17,7 +17,7 @@
 <main>
   <a class="wordmark" href="/">Proofpad</a>
   <h1>Privacy</h1>
-  <p class="mono">Effective November 8, 2026</p>
+  <p class="mono">Effective December 4, 2026</p>
   <p>Proofpad is a calisthenics workout log for iPhone. This page says plainly what the app stores, what is public, and how to delete all of it. There are no advertising or analytics SDKs in the app &mdash; the one third-party SDK besides sign-in draws the Proof+ paywall, described below &mdash; and nothing is sold or shared for marketing.</p>
 
   <h2>Your account</h2>
@@ -50,7 +50,7 @@
   <p>The board-opens alert rides the same switch as the results push: it is sent under Settings &rarr; Tell me when the boards are out, and if your posts move onto a newly opened local board you are told without having asked. If you asked from outside the United States, Tell me when a board opens here also has to be on. Each switch lives in Settings &rarr; Notifications. The token, time zone and ranges are deleted when every switch is off, when you sign out, and when you delete your account; revoking the permission in iOS ends all of them.</p>
 
   <h2>Operations</h2>
-  <p>A few account events send a short internal alert to the people who run Proofpad: signing up, changing your username (the alert says the old and new name), creating a Bout, and deleting your account (the alert names the account, as our record that the deletion happened). A post held for review sends one more, carrying your username and the workout's numbers (reps, sets, minutes) so the review can happen. These alerts are private, go to a Slack workspace only the people who run Proofpad can read, carry nothing else (on deletion, the note you chose to leave), and exist only so we can run the service. When you change your username, we also keep a record of the change &mdash; the old name, the new name, and when &mdash; which is erased with your account.</p>
+  <p>A few account events send a short internal alert to the people who run Proofpad: signing up, changing your username (the alert says the old and new name), creating a Bout, subscribing to Proof+ (the alert names the account and the plan, monthly or yearly), and deleting your account (the alert names the account, as our record that the deletion happened). A post held for review sends one more, carrying your username and the workout's numbers (reps, sets, minutes) so the review can happen. These alerts are private, go to a Slack workspace only the people who run Proofpad can read, carry nothing else (on deletion, the note you chose to leave), and exist only so we can run the service. When you change your username, we also keep a record of the change &mdash; the old name, the new name, and when &mdash; which is erased with your account.</p>
 
   <h2>Where it lives</h2>
   <p>Account and training data is stored on infrastructure hosted by Supabase. Apple and Google each handle only their own sign-in; Resend delivers the sign-in code email and sees only the address it is sent to; Apple delivers notifications and handles Proof+ payments; Superwall draws the paywall as described above; Meta delivers the one Instagram message described above. We do not move your data anywhere else.</p>
